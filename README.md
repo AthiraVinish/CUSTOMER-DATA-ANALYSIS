@@ -115,33 +115,7 @@ Key Insights
 • Understood customer segments and buying patterns
 • Generated insights to support business decisions
 
-Project Structure
 
-Customer Behaviour Analysis
-
-Dataset
-customer_data.csv
-Python
-Customer_Behaviour_Analysis.ipynb
-SQL
-Customer_Analysis_Queries.sql
-Power BI
-Customer_Behaviour_Dashboard.pbix
-Report
-Customer_Behaviour_Analysis_Report.pdf
-Presentation
-Customer_Behaviour_Analysis_Presentation.pptx
-How to Run the Project
-Python Analysis
-Install required libraries:
-
-pip install pandas numpy matplotlib seaborn
-
-Open the Jupyter Notebook.
-Run all cells to perform data cleaning and analysis.
-SQL Analysis
-Import the cleaned dataset into PostgreSQL.
-Execute SQL queries for customer and sales analysis.
 Power BI Dashboard
 Open the Power BI dashboard file.
 Refresh the data connection.
