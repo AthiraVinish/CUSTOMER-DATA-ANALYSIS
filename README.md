@@ -116,12 +116,4 @@ Key Insights
 • Generated insights to support business decisions
 
 
-Power BI Dashboard
-Open the Power BI dashboard file.
-Refresh the data connection.
-Explore interactive reports and insights.
-Conclusion
 
-This project demonstrates an end-to-end data analytics workflow using Python, SQL, and Power BI.
-
-The analysis helps businesses understand customer behaviour, identify purchasing trends, and make data-driven decisions to improve customer engagement and sales performance.
